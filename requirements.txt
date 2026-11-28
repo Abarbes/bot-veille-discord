@@ -1,0 +1,4 @@
+discord.py==2.7.1
+python-dotenv==1.2.4
+feedparser==6.0.14
+httpx==0.29.0
