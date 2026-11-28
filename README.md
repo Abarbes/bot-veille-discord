@@ -50,4 +50,4 @@ Le bot a une limite que j'assume : il ne tourne que lorsque mon PC est allumé, 
 
 ## Pour la suite
 
-Cette première version pose les bases ; je compte la faire évoluer en deux temps. D'abord, ajouter un modèle de langage local qui résumera chaque publication en quelques lignes en français, pour comprendre l'essentiel sans ouvrir chaque avis. Ensuite, relier le bot à mon [mini-SOC Wazuh](https://github.com/Abarbes/mini-soc-wazuh) : quand une nouvelle faille sera publiée, il vérifiera si elle touche l'une des machines que je supervise et me le signalera en priorité.
+Cette première version pose les bases ; je compte la faire évoluer en deux temps. D'abord, ajouter un LLM local qui résumera chaque publication en quelques lignes en français, pour comprendre l'essentiel sans ouvrir chaque avis. Ensuite, relier le bot à mon [mini-SOC Wazuh](https://github.com/Abarbes/mini-soc-wazuh) : quand une nouvelle faille sera publiée, il vérifiera si elle touche l'une des machines que je supervise et me le signalera en priorité.
